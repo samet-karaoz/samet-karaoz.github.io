@@ -1,7 +1,8 @@
 # SAMET KARAÖZ
-**Yazılım Geliştirici (Web & Mobil)**
+**Yazılım Geliştirici & IT Destek (Web, Mobil & Sistem)**
 
-📍 Düzce & İstanbul, Türkiye  
+📍 Merkez / Düzce, Türkiye  
+🪪 Sürücü Belgesi: B Sınıfı • Askerlik: Tecilli  
 📞 +90 539 713 03 57  
 ✉️ [sametkaraoz0@gmail.com](mailto:sametkaraoz0@gmail.com)  
 🌐 **Web Portfolyo:** [https://samet-karaoz.github.io/](https://samet-karaoz.github.io/)  
@@ -11,7 +12,7 @@
 
 ## 🎯 PROFESYONEL ÖZET
 
-Gürpınar İMKB Lisesi Yazılım Geliştirme ve Amasya Üniversitesi Bilgisayar Programcılığı mezunuyum. Web tarafında Vue.js, Tailwind CSS, modern JavaScript (ES6+) ve React; mobil tarafta React Native, Flutter ve Dart ile kullanıcı odaklı, performanslı ve responsive arayüzler inşa ediyorum. Geliştirme süreçlerimi Antigravity ve modern yapay zeka araçlarıyla destekleyerek hızlı prototipleme, temiz kod ve pratik teslimata odaklanıyorum. Teknopark ve kurumsal belediye bilgi işlem stajlarında profesyonel iş akışlarını, takım koordinasyonunu ve sürüm kontrol süreçlerini sahada deneyimledim.
+Gürpınar İMKB Lisesi Yazılım Geliştirme ve Amasya Üniversitesi Bilgisayar Programcılığı mezunuyum. Kurumsal belediye bilgi işlem departmanında 1 yıl boyunca saha ve uzaktan teknik destek (Windows 10/11, imaj, temel network, yazıcı ve IP santral) deneyimi edindim. Web tarafında Vue.js, Tailwind CSS, modern JavaScript (ES6+) ve React; mobil tarafta React Native ve Flutter ile kullanıcı odaklı, performanslı arayüzler geliştiriyorum.
 
 ---
 
@@ -24,8 +25,9 @@ Gürpınar İMKB Lisesi Yazılım Geliştirme ve Amasya Üniversitesi Bilgisayar
 
 ### Bilgi İşlem & Yazılım Stajyeri
 **Beylikdüzü Belediyesi** | *Eylül 2023 — Haziran 2024 (İstanbul)*
-- Yerel yönetim bünyesinde geniş kitlelere hizmet veren kurumsal bilgi işlem süreçlerine destek verildi.
-- Donanım, ağ ve kurumsal yazılım sistemlerinin operasyonel işleyişinde aktif rol alındı.
+- Kurum personeline masaüstü/dizüstü bilgisayarlar ve Windows 10/11 Pro için yerinde ve uzaktan (AnyDesk/RDP) teknik destek sağlandı.
+- Yeni personeller için sıfırdan bilgisayar kurulumu (format, imaj yükleme, kurumsal yazılım ve antivirüs kurulumu) yapıldı.
+- Ağ yazıcıları (Network Printer), IP telefon/santral ayarları, switch kabin kontrolleri ve Ethernet (RJ45) kablolama ile LAN arızaları giderildi.
 
 ---
 
@@ -53,7 +55,8 @@ Gürpınar İMKB Lisesi Yazılım Geliştirme ve Amasya Üniversitesi Bilgisayar
 - **Web (Frontend):** Vue.js (Vue 3), Tailwind CSS, HTML5, CSS3, JavaScript (ES6+), React, Bootstrap, Responsive Web Tasarım
 - **Mobil Geliştirme:** React Native, Flutter, Dart, Cross-Platform Mobil Arayüzler
 - **Backend & Veritabanı:** Python, C#, PHP, SQL, Firebase
-- **Araçlar & Metodoloji:** Git, GitHub, Antigravity AI, VS Code, Figma, Vercel, RESTful API entegrasyonu
+- **Sistem, Ağ & IT Destek:** Windows 10/11 Pro, Format & İmaj, TCP/IP, Switch, RJ45 Ethernet Kablolama, Network Printer, IP Telefon/Santral, AnyDesk/RDP, Donanım Arıza Tespiti, Microsoft Office
+- **Araçlar & Metodoloji:** Git, GitHub, AI Destekli Geliştirme, VS Code, Figma, Vercel, RESTful API entegrasyonu
 
 ---
 
