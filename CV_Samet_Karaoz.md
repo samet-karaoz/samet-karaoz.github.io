@@ -1,5 +1,5 @@
 # SAMET KARAÖZ
-**Yazılım Geliştirici & IT Destek (Web, Mobil & Sistem)**
+**Bilgi İşlem & IT Destek • Teknik Personel**
 
 📍 Merkez / Düzce, Türkiye  
 🪪 Sürücü Belgesi: B Sınıfı • Askerlik: Tecilli  
@@ -12,22 +12,21 @@
 
 ## 🎯 PROFESYONEL ÖZET
 
-Gürpınar İMKB Lisesi Yazılım Geliştirme ve Amasya Üniversitesi Bilgisayar Programcılığı mezunuyum. Kurumsal belediye bilgi işlem departmanında 1 yıl boyunca saha ve uzaktan teknik destek (Windows 10/11, imaj, temel network, yazıcı ve IP santral) deneyimi edindim. Web tarafında Vue.js, Tailwind CSS, modern JavaScript (ES6+) ve React; mobil tarafta React Native ve Flutter ile kullanıcı odaklı, performanslı arayüzler geliştiriyorum.
+Gürpınar İMKB Lisesi Bilişim Teknolojileri ve Amasya Üniversitesi Bilgisayar Programcılığı mezunuyum. Kurumsal belediye bilgi işlem departmanında 1 yıl boyunca saha ve uzaktan IT destek (Windows 10/11, format/imaj, temel network, yazıcı ve IP santral) deneyimi edindim. İleri düzey MS Office (Excel/Word) ve dokümantasyon takibi yetkinliğimle; Düzce bölgesindeki üretim ve teknoloji tesislerinin bilgi işlem, teknik destek ve veri/dokümantasyon operasyonlarında uzun vadeli katkı sağlamayı hedefliyorum.
 
 ---
 
 ## 💼 İŞ VE STAJ DENEYİMİ
 
-### Web Geliştirme Stajyeri
-**Getap Gelişim Takip Programı (Teknopark)** | *Ağustos 2026 — Eylül 2026 (Uzaktan)*
-- Teknopark bünyesindeki yazılım geliştirme operasyonlarına uzaktan katılım sağlandı.
-- Modern web standartları, Git versiyon kontrol süreçleri ve takım içi iş akışları deneyimlendi.
-
-### Bilgi İşlem & Yazılım Stajyeri
+### Bilgi İşlem & IT Destek Stajyeri
 **Beylikdüzü Belediyesi** | *Eylül 2023 — Haziran 2024 (İstanbul)*
 - Kurum personeline masaüstü/dizüstü bilgisayarlar ve Windows 10/11 Pro için yerinde ve uzaktan (AnyDesk/RDP) teknik destek sağlandı.
 - Yeni personeller için sıfırdan bilgisayar kurulumu (format, imaj yükleme, kurumsal yazılım ve antivirüs kurulumu) yapıldı.
 - Ağ yazıcıları (Network Printer), IP telefon/santral ayarları, switch kabin kontrolleri ve Ethernet (RJ45) kablolama ile LAN arızaları giderildi.
+
+### Teknik Süreç & Proje Stajyeri
+**Getap Gelişim Takip Programı (Teknopark)** | *Ağustos 2026 — Eylül 2026 (Uzaktan)*
+- Teknopark bünyesindeki proje iş akışlarının takibi, teknik dokümantasyon ve sürüm kontrol süreçlerinde görev alındı.
 
 ---
 
@@ -52,11 +51,9 @@ Gürpınar İMKB Lisesi Yazılım Geliştirme ve Amasya Üniversitesi Bilgisayar
 
 ## 🛠️ TEKNİK BECERİLER
 
-- **Web (Frontend):** Vue.js (Vue 3), Tailwind CSS, HTML5, CSS3, JavaScript (ES6+), React, Bootstrap, Responsive Web Tasarım
-- **Mobil Geliştirme:** React Native, Flutter, Dart, Cross-Platform Mobil Arayüzler
-- **Backend & Veritabanı:** Python, C#, PHP, SQL, Firebase
-- **Sistem, Ağ & IT Destek:** Windows 10/11 Pro, Format & İmaj, TCP/IP, Switch, RJ45 Ethernet Kablolama, Network Printer, IP Telefon/Santral, AnyDesk/RDP, Donanım Arıza Tespiti, Microsoft Office
-- **Araçlar & Metodoloji:** Git, GitHub, AI Destekli Geliştirme, VS Code, Figma, Vercel, RESTful API entegrasyonu
+- **Sistem, Ağ & IT Destek:** Windows 10/11 Pro, Format & İmaj, TCP/IP, Switch, RJ45 Ethernet Kablolama, Network Printer, IP Telefon/Santral, AnyDesk/RDP, Donanım Arıza Tespiti
+- **Ofis, Dokümantasyon & Veri:** MS Excel, MS Word, Dokümantasyon, Raporlama, Veri Takibi, SQL
+- **Ek Teknik Altyapı:** HTML5, CSS3, JavaScript, Python, C#, PHP, Git & GitHub
 
 ---
 
